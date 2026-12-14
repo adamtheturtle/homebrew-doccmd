@@ -3,8 +3,8 @@ class Doccmd < Formula
 
   desc "Run tools against code blocks in documentation"
   homepage "None"
-  url "https://files.pythonhosted.org/packages/00/a1/574b697db524352dedd9630a2196e96482b0d181439e68a450650f4e7817/doccmd-2026.12.10.tar.gz"
-  sha256 "c240158a2a772d7f9242feeaf15246b9add5050d804ee6763a6ec947a10ee966"
+  url "https://files.pythonhosted.org/packages/48/a3/8b91b6a4640879a74dd82ed31b3e1bb18cf95efcba25b02c6b2addc8d927/doccmd-2026.12.14.tar.gz"
+  sha256 "1f746eec26dc0cce45399b11bc76f05ba9e3fa44d8633aaaf958cd99d486b206"
 
   depends_on "python3"
 
@@ -59,8 +59,8 @@ class Doccmd < Formula
   end
 
   resource "idna" do
-    url "https://files.pythonhosted.org/packages/7b/f2/49de8a3ad60ecb57466235a74f9446cf644604ae187b9d8bde736ba95a62/idna-3.21.tar.gz"
-    sha256 "13c8b14853c5c336eaab526f3390817e9c8fcd8fa175abdd1a7480a5c94f99cb"
+    url "https://files.pythonhosted.org/packages/f4/93/83426e4c44739bb1a111a50d9bbb4a6153da9626b0a662a5abf646d95a02/idna-3.22.tar.gz"
+    sha256 "136575f565152762663bf6bd8c7f11b78fc2e31c9b7bc2305c5a7bc61b7788ed"
   end
 
   resource "imagesize" do
@@ -129,8 +129,8 @@ class Doccmd < Formula
   end
 
   resource "Sphinx" do
-    url "https://files.pythonhosted.org/packages/fc/73/567727fc8c8d85bc3adc88a246e12937cfda8d565cf1d80e85bceaa61fe5/sphinx-9.1.1.tar.gz"
-    sha256 "48b627f02908f22c601b3ba9c7b17265b4f315dd05c8bc64cd4da41183f44fbc"
+    url "https://files.pythonhosted.org/packages/64/d4/413466f0be8b1cb0e3e43893a148b96d7462d0923d82b4166b21afc5f30c/sphinx-9.2.0.tar.gz"
+    sha256 "90470459f3cab15d9dfed146c71cf77694b0445df17b2e0e69059cb9f7fc9ee4"
   end
 
   resource "sphinxcontrib-applehelp" do
@@ -169,13 +169,13 @@ class Doccmd < Formula
   end
 
   resource "sybil-extras" do
-    url "https://files.pythonhosted.org/packages/a4/dc/ed9fd93150c0d79beffbabe326a75d9df20dcf5b88713cbb441d63817bd4/sybil_extras-2026.11.23.tar.gz"
-    sha256 "f815774d360f0a2efba74b2d548b6b2aa893c41ebaf8dbcdc7e72297447e570c"
+    url "https://files.pythonhosted.org/packages/8c/89/c1e5ed36e323f757888970b9aeb80d9063247b9188f4297b951146b69f43/sybil_extras-2026.12.14.tar.gz"
+    sha256 "4ffb067df2db20ccf1154b978145bca87657ab559d98fc9caa9f20ca5de817b0"
   end
 
-  resource "typing-extensions" do
-    url "https://files.pythonhosted.org/packages/f6/cc/6253133b5bb138fc3306cebfbda2c520f545d36b5be2c7255cc528bb45d6/typing_extensions-4.16.0.tar.gz"
-    sha256 "dc983d19a509c94dba722ee6abd33940f7c05a89e243c47e907eb4db6f1a43e5"
+  resource "unopt" do
+    url "https://files.pythonhosted.org/packages/cf/99/82b557594538ac52d8240dec962a8555aeb7da5ba1f664c28a1da58f6b94/unopt-0.3.0.tar.gz"
+    sha256 "7d9de68d44b6390c67727def1ece0f8ebcbfeb8bcf622db11e05e7a0ac8384e4"
   end
 
   resource "urllib3" do
